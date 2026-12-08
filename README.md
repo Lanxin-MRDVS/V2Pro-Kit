@@ -15,7 +15,7 @@
 | Release | GitHub publication date | Notes / packages |
 | --- | --- | --- |
 | V1.3.0 | 2026-12-08 | [Release Notes](releases/README.md#v1-3-0) · [Release](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.3.0) |
-| V1.2.1 | 2026-10-22 | [Release Notes / packages](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.2.1) |
+| V1.2.1 | 2026-10-22 | [Release Notes](releases/README.md#v1-2-1) · [Original Release](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.2.1) |
 | V1.2.0 | 2026-06-12 | [Release Notes](releases/README.md#v1-2-0) · [Original Release](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.2.0) |
 | V1.1.1 | 2026-03-10 | [Release Notes](releases/README.md#v1-1-1) · [Original Release](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/Firmware) |
 

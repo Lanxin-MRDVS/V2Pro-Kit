@@ -1,5 +1,9 @@
 # Firmware Upgrade & Device IP Modification
 
+Current package references: [V1.3.0](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.3.0). Reviewed 2026-12-08. Screenshots below show an earlier interface; check the installed frontend before following button names.
+
+The V1.3.0 delivery includes Body, frontend and integrated device firmware packages plus ROS integration SDKs. These are different components, not five mandatory device upgrade steps.
+
 The system firmware consists of two components, each with a different update method:
 
 **Embedded Firmware** - includes low-level drivers and system firmware. This can be updated using the **GUI tool** (available for Windows and Ubuntu).
@@ -26,12 +30,13 @@ The Windows version is recommended as it offers greater stability.
 
 The GUI tool is only required for firmware updates - it is not needed for normal system operation.
 
-Download the latest Firmware update package at:
+Current delivery and version-specific package notes:
 
 https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases
 
-1. Firmware package name: hontai_update_xxxxxx_Vxxx.bin \
-(currently we are using [V2Pro-update-V1.1.2_260609.bin](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/V2Pro-update-V1.1.2_260609.bin))
+The GUI screenshots below describe the historical hardware-patch procedure. [V2Pro-update-V1.1.2_260609.bin](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/V2Pro-update-V1.1.2_260609.bin) belongs to V1.2.0 and is not part of the V1.3.0 delivery.
+
+V1.3.0 supplies [V2_firmware_update_261027_V1.1.2.bin](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/V2_firmware_update_261027_V1.1.2.bin) as integrated device firmware. Its component identifier remains V1.1.2. Do not infer its installation method or upgrade necessity from the filename alone; use the instructions applicable to the installed device. The ZIP frontend/Body procedure below is separate.
 
 <img alt="Näyttökuva 2026-06-22 kello 17 04 02" src="https://github.com/user-attachments/assets/c1b53371-2362-494b-a24a-220bbb843256" />
 
@@ -70,8 +75,8 @@ Download the latest Front-end update package and Algorithm update firmware at:
 
 https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases
 
-1. Front-end update package: [rob0525.zip](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/rob0525.zip)
-2. Algorithm update firmware: [hontai_2.1.43-V2-Normal_971b8_260529A0529_200954_md5182a8.zip](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/hontai_2.1.43-V2-Normal_971b8_260529A0529_200954_md5182a8.zip)
+1. Front-end update package: [rob_0723.zip](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/rob_0723.zip)
+2. Algorithm update firmware: [hontai_1.3.0_99aaa_261014A1014_144242_md56e735.zip](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/hontai_1.3.0_99aaa_261014A1014_144242_md56e735.zip)
 
 <img alt="Näyttökuva 2026-06-22 kello 18 12 44" src="https://github.com/user-attachments/assets/dc2f0ce2-e0f4-4780-9a82-307686c232ea" />
 
@@ -111,7 +116,7 @@ After uploading the algorithm firmware update package, the Algorithm firmware wi
 ---
 
 <p align="center">
-  <sub><em>Last updated: June 2026</em></sub><br>
+  <sub><em>Package references reviewed: 2026-12-08; original interface screenshots: June 2026</em></sub><br>
   <sub><em>Hangzhou Lanxin Technology Co., Ltd. & MRDVS Co., Ltd.</em></sub><br>
   <sub><em>All Rights Reserved.</em></sub>
 </p>

@@ -50,6 +50,25 @@ fbe32fb267a2f3eeab9a9eef1925798245d65bb70efcb51de11aee445faa7418  ros2.zip
 
 This file is the consolidated English software history. Original GitHub Releases, tags, dates, and assets remain available at their existing URLs. Document revisions are tracked separately on the [homepage](../README.md#user-content-document-update-history).
 
+<a id="v1-2-1"></a>
+## V1.2.1
+
+**GitHub publication date:** 2026-10-22 · [Original Release](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.2.1)
+
+### Supplied update packages
+
+| Package | Installation entry | Original filename |
+| --- | --- | --- |
+| Hardware update | LxCameraViewer | `V2Pro-update-V1.1.2_260709.bin` |
+| Device firmware update | Firmware Upgrade | `hontai_2.1.43-V2-Normal_2a124_260707A0708_094959_md5f03ff.zip` |
+| Frontend update | Frontend update | `rob_0612.zip` |
+
+These three packages are supplied together as release V1.2.1. Original component filenames are preserved. The release version and component build identifiers are separate.
+
+Keep power and network connected during an update. Use the appropriate update entry for each package.
+
+
+
 <a id="v1-2-0"></a>
 
 ## V1.2.0

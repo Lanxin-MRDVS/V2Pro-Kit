@@ -1,6 +1,8 @@
 # V2 Pro First-Time Setup & Mapping Guide
 
 
+> Reviewed against [White Paper V1.1 (2026-10-22)](https://github.com/Lanxin-MRDVS/V2Pro-Kit/blob/main/downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf) and [V1.3.0 packages](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.3.0) on 2026-12-08. Existing screenshots illustrate an earlier frontend.
+
 ## Document Overview
 
 This guide provides step-by-step instructions for the complete deployment and operational workflow of the V2 Pro device. It walks you through hardware setup, network configuration, map creation, and localization tasks.
@@ -97,6 +99,10 @@ To access the Web Portal, open your web browser and enter http://192.168.100.201
 </div>
 
 ## 3. Creating a Map
+
+A new session covers up to 20,000 m² and 2,000 m of travel; each extension adds up to 5,000 m². Start and finish extensions inside the existing map and re-enter it when practical. The supplied web frontend displays up to 250,000 m² including extensions; this is not a limit on user-developed map display frontends. Export a map backup before starting. Once capture begins, communication may be disconnected while the module remains powered; reconnect to end capture.
+
+After manually applying a new map, restart the program, wait about 30 seconds, relocalize, and verify position and heading. A mapped QR tag automatically selects its associated map and relocalizes without a manual restart.
 
 
 ### 3.1 Start Mapping
@@ -324,11 +330,11 @@ For detailed relocalization QR Code deployment Instructions, please refer to: ht
 
 **A:** If the vehicle is moved while powered down, the system no longer has a valid last known position. However, the preferred approach is to avoid losing position in the first place.
 
-Therefore, it is strongly recommended to provide a continuous power supply from the forklift. In this case, even if the vehicle is turned off (ignition off), the localization device remains powered, so the location is never lost. If a continuous power supply from the forklift is not available, consider integrating a battery bank to provide continuous power to the device.
+Therefore, it is strongly recommended to provide a continuous power supply from the forklift. In this case, even if the vehicle is turned off (ignition off), the localization device remains powered, reducing interruptions caused by power loss; localization validity must still be monitored. If a continuous power supply from the forklift is not available, consider integrating a battery bank to provide continuous power to the device.
 If continuous power is truly not feasible, the following re-localization solutions are available:
 
 Option 1: Visual QR-Code Re-localization
-This is the fastest and most reliable method for recovering position after power loss. AprilTag QR codes can be deployed on ceilings, walls, or columns. If the vehicle is moved while off (e.g., towed to a new bay), simply drive it to any pre-deployed QR code in the facility. The onboard camera will scan the code, and the system will re-establish its exact position within 2 seconds.
+This is the fastest and most reliable method for recovering position after power loss. AprilTag QR codes can be deployed on ceilings, walls, or columns. If the vehicle is moved while off (e.g., towed to a new bay), simply drive it to any pre-deployed QR code in the facility. The onboard camera will scan the code, and the system will re-establish its exact position in approximately 4 seconds under the white paper conditions.
 Additionally, QR codes can be placed at the vehicle charging station or parking area. In this case, the system will automatically re-localize each time the device is powered on.
 
 Option 2: Manual Map-Based Re-localization
@@ -341,7 +347,7 @@ For Vibration & Occlusion: Industrial-grade mechanical design withstands typical
 
 ### Q: Does the system suffer from positioning drift over time or distance?
 
-**A:** The system is fundamentally immune to positioning drift. The Fusion-SLAM™ engine performs absolute localization by continuously matching real-time sensor data - including ceiling visual features and LiDAR scans - against a fixed, pre-built global map. Unlike systems that rely on wheel odometry or inertial measurements (which accumulate error), our solution calculates pose directly relative to the map's absolute coordinate frame. This architecture eliminates cumulative drift entirely, ensuring stable, centimeter-accurate positioning regardless of operating duration or travel distance.
+**A:** Localization is estimated relative to a stored map, but drift or invalid localization can still occur. Wheel slip can make vehicle odometry and LiDAR odometry disagree; feature-poor environments, structural changes, sensor obstruction and prolonged direct sunlight also require assessment. Check localization status and pose timestamps, not coordinates alone.
 
 ### Q: Will layout changes require re-mapping? 
 
@@ -349,9 +355,7 @@ For Vibration & Occlusion: Industrial-grade mechanical design withstands typical
 
 ### Q: Do I need to re-map if the vehicle model (especially with different height) is changed?
 
-**A:** It depends. Usually, re-mapping is not needed for most situations when operating in the same area, even if the mounting method of the V2 Pro device changes (e.g., different bracket, different position on the new vehicle).
-Once the mounting height is changed, the camera's Z parameter needs to be adjusted to the correct value, where the Z parameter = the height of the topmost part of the camera section of the V2 Pro above the floor.
-However, if the change in the V2 Pro's mounting height above the floor exceeds 20% of the V2 Pro's distance to the ceiling/roof, it is recommended to re-map the area.
+**A:** A map cannot be assumed reusable after a mounting-height change. A small difference of no more than 50 cm relative to the mapping height is allowed only when the surrounding LiDAR features remain unchanged. Update the mounting parameters and validate the intended routes. Otherwise create a suitable map for the new mounting arrangement.
 
 ### Q: Is separate mapping required for different floors? 
 
@@ -367,7 +371,7 @@ To reduce noise and prevent self-detection of the vehicle body, the standard V2 
 To address this, we offer a customized firmware version that reduces or disables the 1.5 m filtering range. This retains more wall data in confined spaces, thereby improving stability during rotations and cornering.
 
 ### Q: Does the system require a network to function?
-**A:** Yes. To output real-time positioning data to the vehicle's controller or a fleet management system, a local network connection is required. The system supports multiple connection methods to suit different deployment environments:
+**A:** Localization runs onboard. A communication outage alone does not mean localization has failed. A working communication link is needed to deliver live positioning data to the vehicle controller or fleet system. The system supports multiple connection methods to suit different deployment environments:
 
 Ethernet (wired): The primary and recommended interface for maximum reliability and bandwidth.
 
@@ -381,7 +385,7 @@ Wi-Fi (wireless): Integrated Wi-Fi support provides flexibility where cabling is
 ![Image placeholder: WLAN connection issue](https://pub-7b25325ec91643989210e56dc1a181a4.r2.dev/v2pro_wp/c-13-1.png)
 
 Root Cause:  
-The V2 Pro device operates on the 192.168.0.X subnet by default. If a client device (e.g., a PC) is on a different subnet (e.g., 192.168.2.X), the connection may fail due to incorrect routing table configuration.
+The following troubleshooting example assumes a device configured on the 192.168.0.X subnet; it is not a second factory-default IP specification. If a client device (e.g., a PC) is on a different subnet (e.g., 192.168.2.X), the connection may fail due to incorrect routing table configuration.
 
 Important Note:
 
@@ -421,7 +425,7 @@ Recommended Setup: Use a Mobile Hotspot
 ---
 
 <p align="center">
-  <sub><em>Last updated: June 2026</em></sub><br>
+  <sub><em>Content reviewed: 2026-12-08; original interface screenshots retained</em></sub><br>
   <sub><em>Hangzhou Lanxin Technology Co., Ltd. & MRDVS Co., Ltd.</em></sub><br>
   <sub><em>All Rights Reserved.</em></sub>
 </p>
