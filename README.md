@@ -22,14 +22,14 @@ The release version does not replace the individual component versions. Existing
 </details>
 
 <details>
-<summary><strong>Document history</strong> · Chinese V1.1 / English V0.1 / deployment guides</summary>
+<summary><strong>Document history</strong> · White Paper V1.1 / V0.1 / deployment guides</summary>
 
 <a id="document-update-history"></a>
 
 | Document | Version | Document date | Read |
 | --- | --- | --- | --- |
-| Localization Module Product White Paper (Chinese) | V1.1 | 2026-10-08 | [Chinese PDF](downloads/knowledge-community/v2pro-whitepaper-v1.1/%E8%BF%88%E5%B0%94%E5%BE%AE%E8%A7%86_V2Pro%E5%AE%9A%E4%BD%8D%E6%A8%A1%E7%BB%84_%E7%99%BD%E7%9A%AE%E4%B9%A6_v1_1.pdf) |
-| Localization Module Product White Paper (English) | V0.1 | 2026-10-09 | [English PDF](Document/V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf) |
+| Localization and Navigation Module Product White Paper | V1.1 | 2026-10-22 | [English PDF](downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf) |
+| Localization Module Product White Paper (archived) | V0.1 | 2026-10-09 | [English PDF](Document/V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf) |
 | First-Time Setup & Mapping Guide | Unversioned | Not specified | [Guide](Document/First-Time%20Setup%20%26%20Mapping%20Guide.md) |
 | Firmware Upgrade & Device IP Modification | Unversioned | June 2026 | [Guide](Document/Firmware%20Upgrade%20%26%20Device%20IP%20Modification.md) |
 
@@ -54,11 +54,9 @@ The module provides localization. Vehicle motion control, goods identification a
 <strong>Device update packages</strong><br>
 <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/rob0525.zip">Web Frontend</a> + <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/hontai_2.1.43-V2-Normal_971b8_260529A0529_200954_md5182a8.zip">Algorithm (Body)</a><br>
 Update as a matching pair.<br><br>
-<strong>White papers by language</strong><br>
-<code>V1.1</code> · Chinese · 2026-10-08<br>
-<a href="downloads/knowledge-community/v2pro-whitepaper-v1.1/%E8%BF%88%E5%B0%94%E5%BE%AE%E8%A7%86_V2Pro%E5%AE%9A%E4%BD%8D%E6%A8%A1%E7%BB%84_%E7%99%BD%E7%9A%AE%E4%B9%A6_v1_1.pdf">Chinese White Paper</a><br><br>
-<code>V0.1</code> · English · 2026-10-09<br>
-<a href="Document/V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf">English White Paper</a><br><br>
+<strong>Latest white paper</strong><br>
+<code>V1.1</code> · 2026-10-22<br>
+<a href="downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf">English White Paper</a><br><br>
 <a href="#user-content-software-update-history"><strong>View software history ↑</strong></a><br>
 <a href="#user-content-document-update-history">View document history ↑</a>
 </td>
@@ -77,7 +75,7 @@ Update as a matching pair.<br><br>
 <tr>
 <td><a id="1-check-product-fit"></a><strong>1. Check product fit</strong></td>
 <td>Confirm the indoor route, mounting space, sensor views, power and positioning requirements.</td>
-<td><a href="Document/V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf">White Paper</a></td>
+<td><a href="downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf">White Paper</a></td>
 </tr>
 <tr>
 <td><a id="2-mount-power-and-connect"></a><strong>2. Mount &amp; connect</strong></td>
@@ -170,7 +168,7 @@ V2 Pro supplies localization for AGVs, AMRs and material-handling vehicles in wa
 <a id="3-technical-specifications"></a>
 ### Key specifications and operating limits
 
-The following values come from **White Paper V0.1**, and apply when its installation, environmental and map requirements are met. Validate the delivered firmware and actual operating routes for the project.
+The following values come from **White Paper V1.1 (2026-10-22)**, and apply when its installation, environmental and map requirements are met. Validate the delivered firmware and actual operating routes for the project.
 
 | Parameter | Specification / condition |
 | --- | --- |
@@ -178,7 +176,11 @@ The following values come from **White Paper V0.1**, and apply when its installa
 | Localization accuracy | 1–3 cm position error; ±1° heading error |
 | Valid pose output | 20 Hz; output latency <20 ms. Update interval and latency are different measures. |
 | Vehicle speed | Up to 15 km/h for localization; up to 3 km/h for mapping |
-| Map creation | Up to 20,000 m² and 2,000 m cumulative travel per normal mapping session |
+| Map creation | Up to 20,000 m² and 2,000 m cumulative travel per new mapping session; up to 5,000 m² per extension |
+| Web map display | Up to 250,000 m² including extensions in the supplied web interface; this is not a limit on a user-developed map display frontend |
+| Startup and relocalization | 40 s from power-on to localization; 4 s relocalization; 99% relocalization success rate |
+| Localization availability | >99.9%; availability and relocalization success rate are distinct measures |
+| Motion and QR limits | Approx. 30°/s maximum yaw rate; travel below 8 km/h through the QR detection area; QR detection range 10 m |
 | Operating environment | Primarily indoor; brief outdoor sections require route-specific assessment |
 | Camera | Upward-looking; 1–15 m to overhead features; 108° × 57° field of view (±3°) |
 | LiDAR | 270° scan; 15 m range at 10% reflectivity / 40 m at 90% reflectivity |
@@ -188,14 +190,17 @@ The following values come from **White Paper V0.1**, and apply when its installa
 
 Keep the camera and LiDAR views clear and mount the module level on a rigid structure. Avoid long, feature-poor routes and prolonged direct sunlight on the camera. Reusing a map after a small mounting-height change requires a difference of no more than 50 cm and unchanged surrounding LiDAR features. Use a separate map for each floor.
 
-Coordinates alone do not establish valid localization: check localization status and timestamps. The module continues computing onboard, so communication loss and localization failure are different conditions. Full performance definitions and limits are in the [White Paper](Document/V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf).
+Start and finish each map extension in the existing mapped area and re-enter it as often as practical. Export a map backup before mapping. After manually applying a new map, restart the program, wait about 30 seconds and relocalize. A recognized mapped QR tag automatically selects its associated map and restores localization without a manual restart. QR tags must be registered, fully visible and printed at original size with a toner-based laser printer; no two tags may appear in the camera view at the same time.
+
+Coordinates alone do not establish valid localization: check localization status and timestamps. The module continues computing onboard, so communication loss and localization failure are different conditions. Full performance definitions and limits are in the [White Paper](downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf).
 
 </details>
 
 ## Repository layout
 
 ```text
-Document/   English white paper, existing guides and documentation index
+Document/   Archived English white paper, existing guides and documentation index
+downloads/knowledge-community/   Current product white paper and reference PDFs
 img/        Existing images and shared page visuals
 releases/   One consolidated Release Notes file; binaries stay in GitHub Releases
 README.md   Product overview, current downloads and collapsed version histories
