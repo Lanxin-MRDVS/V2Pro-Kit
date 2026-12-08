@@ -1,5 +1,51 @@
 # V2 Pro Release Notes
 
+<a id="v1-3-0"></a>
+## V1.3.0
+
+GitHub publication date: 2026-12-08. [Release and downloads](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.3.0)
+
+Latest V2Pro delivery package. The release version is V1.3.0; component filenames and version identifiers are preserved.
+
+### Packages
+
+| Component | Original filename | Bytes |
+| --- | --- | --- |
+| Algorithm / Body (V1.3.0) | `hontai_1.3.0_99aaa_261014A1014_144242_md56e735.zip` | 25529978 |
+| Web frontend | `rob_0723.zip` | 14556657 |
+| ROS 1 integration SDK | `ros1.zip` | 270856 |
+| ROS 2 integration SDK | `ros2.zip` | 240261 |
+| Integrated device firmware (component V1.1.2) | `V2_firmware_update_261027_V1.1.2.bin` | 27581925 |
+
+### Installation and scope
+
+- The Body ZIP and web frontend ZIP are device update packages. Use the corresponding Firmware Upgrade and Frontend update entries in the supplied upgrade guide.
+- The integrated BIN is a separate device firmware package, not a PC installer or an additional mandatory step. Follow the procedure applicable to the installed device and firmware.
+- ROS 1 and ROS 2 archives are host-side integration SDKs; use the package for your ROS environment.
+- Keep power and network stable during device updates and verify the resulting component versions.
+- Detailed feature changes and an exhaustive hardware/firmware compatibility matrix were not included in this delivery.
+- White Paper V1.1 is a document version, independent of this software release. Previous software releases remain available.
+
+### Downloads
+
+- [hontai_1.3.0_99aaa_261014A1014_144242_md56e735.zip](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/hontai_1.3.0_99aaa_261014A1014_144242_md56e735.zip)
+- [rob_0723.zip](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/rob_0723.zip)
+- [ros1.zip](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/ros1.zip)
+- [ros2.zip](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/ros2.zip)
+- [V2_firmware_update_261027_V1.1.2.bin](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/V2_firmware_update_261027_V1.1.2.bin)
+
+### SHA-256
+
+```text
+665a724d96204b4b54fa38b34e987e9a4358b2e823abe93d622d40caa204a8ca  hontai_1.3.0_99aaa_261014A1014_144242_md56e735.zip
+5e2ef3d61aafa5ed95299a3bcc2c3f21e08442159eea21e73a10764d297e6da8  rob_0723.zip
+3b69118ad32c8d751b21c6d828285654d8c2805c2e456de5da17825dcb68c27e  ros1.zip
+fbe32fb267a2f3eeab9a9eef1925798245d65bb70efcb51de11aee445faa7418  ros2.zip
+00a20a63320e764c09c90b7e57147e740f96aeddc63638bc7dac5e66a05b6027  V2_firmware_update_261027_V1.1.2.bin
+```
+
+
+
 [Home](../README.md) / Release Notes
 
 This file is the consolidated English software history. Original GitHub Releases, tags, dates, and assets remain available at their existing URLs. Document revisions are tracked separately on the [homepage](../README.md#user-content-document-update-history).

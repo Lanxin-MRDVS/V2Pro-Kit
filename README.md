@@ -8,12 +8,14 @@
 > **Before you update:** Check the installed Body, Frontend and embedded firmware versions. Use the matching packages and upgrade instructions. White paper versions are document revisions, not firmware versions.
 
 <details>
-<summary><strong>Software history</strong> · V1.2.0 / V1.1.1</summary>
+<summary><strong>Software history</strong> · V1.3.0 / V1.2.1 / V1.2.0 / V1.1.1</summary>
 
 <a id="software-update-history"></a>
 
 | Release | GitHub publication date | Notes / packages |
 | --- | --- | --- |
+| V1.3.0 | 2026-12-08 | [Release Notes](releases/README.md#v1-3-0) · [Release](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.3.0) |
+| V1.2.1 | 2026-10-22 | [Release Notes / packages](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.2.1) |
 | V1.2.0 | 2026-06-12 | [Release Notes](releases/README.md#v1-2-0) · [Original Release](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.2.0) |
 | V1.1.1 | 2026-03-10 | [Release Notes](releases/README.md#v1-1-1) · [Original Release](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/Firmware) |
 
@@ -49,10 +51,10 @@ The module provides localization. Vehicle motion control, goods identification a
 <td width="34%" valign="top">
 <strong>Release status</strong><br><br>
 <a id="latest-software"></a><a id="4-resources"></a>
-<strong>Latest software · V1.2.0</strong><br>
-2026-06-12 · <a href="releases/README.md#v1-2-0">Release Notes</a><br><br>
+<strong>Latest software · V1.3.0</strong><br>
+2026-12-08 · <a href="releases/README.md#v1-3-0">Release Notes</a><br><br>
 <strong>Device update packages</strong><br>
-<a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/rob0525.zip">Web Frontend</a> + <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/hontai_2.1.43-V2-Normal_971b8_260529A0529_200954_md5182a8.zip">Algorithm (Body)</a><br>
+<a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/rob_0723.zip">Web Frontend</a> + <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/hontai_1.3.0_99aaa_261014A1014_144242_md56e735.zip">Algorithm (Body)</a><br>
 Update as a matching pair.<br><br>
 <strong>Latest white paper</strong><br>
 <code>V1.1</code> · 2026-10-22<br>
@@ -86,8 +88,8 @@ Update as a matching pair.<br><br>
 <td><a id="check-versions-and-update-if-needed"></a><a id="3-check-versions-and-update-if-needed"></a><strong>3. Check versions</strong></td>
 <td>Check Body, Frontend and embedded firmware. Use the matching Frontend + Body pair in Release status if an update is needed.<br><br>
 <strong>Other firmware — only when required:</strong><br>
-<a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/V2Pro-update-V1.1.2_260609.bin">Hardware Patch</a> — apply through LxCameraViewer as directed in the guide.<br>
-<a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/V2_firmware_update_260324_V1.1.2.bin">Integrated Firmware</a> — follow the release instructions if the Web Front-End upgrade option is missing.</td>
+<a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/V2Pro-update-V1.1.2_260609.bin">Historical Hardware Patch</a> — retained from V1.2.0; not part of the V1.3.0 delivery. Apply only when directed for the installed device.<br>
+<a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/V2_firmware_update_261027_V1.1.2.bin">Integrated Firmware</a> — follow the release instructions if the Web Front-End upgrade option is missing.</td>
 <td><a href="Document/Firmware%20Upgrade%20%26%20Device%20IP%20Modification.md">Upgrade Guide</a></td>
 </tr>
 <tr>
@@ -130,12 +132,12 @@ Use only the resources required for your task. Normal setup and mapping use the 
 </tr>
 <tr>
 <td><strong>ROS 1 integration</strong></td>
-<td><a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/wiki/V2-Pro-ROS1-Interface">Interface Guide</a> · <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/V2_ROS1.zip">SDK Package</a></td>
+<td><a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/wiki/V2-Pro-ROS1-Interface">Interface Guide</a> · <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/ros1.zip">SDK Package</a></td>
 <td>Step 5 · ROS 1 systems</td>
 </tr>
 <tr>
 <td><strong>ROS 2 integration</strong></td>
-<td><a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/wiki/V2-Pro-ROS2-Interface">Interface Guide</a> · <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/V2_ROS2.zip">SDK Package</a></td>
+<td><a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/wiki/V2-Pro-ROS2-Interface">Interface Guide</a> · <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/ros2.zip">SDK Package</a></td>
 <td>Step 5 · ROS 2 systems</td>
 </tr>
 </tbody>
