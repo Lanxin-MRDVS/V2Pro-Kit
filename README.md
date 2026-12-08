@@ -5,7 +5,7 @@
 
 <p align="center"><strong>Onboard LiDAR, vision and IMU fusion for vehicle position, heading and localization status.</strong></p>
 
-> **Before you update:** Check the installed Body, Frontend and embedded firmware versions. Use the matching packages and upgrade instructions. White Paper V0.1 is a document revision, not a firmware version.
+> **Before you update:** Check the installed Body, Frontend and embedded firmware versions. Use the matching packages and upgrade instructions. White paper versions are document revisions, not firmware versions.
 
 <details>
 <summary><strong>Software history</strong> · V1.2.0 / V1.1.1</summary>
@@ -22,13 +22,14 @@ The release version does not replace the individual component versions. Existing
 </details>
 
 <details>
-<summary><strong>Document history</strong> · White Paper V0.1 / existing deployment guides</summary>
+<summary><strong>Document history</strong> · Chinese V1.1 / English V0.1 / deployment guides</summary>
 
 <a id="document-update-history"></a>
 
 | Document | Version | Document date | Read |
 | --- | --- | --- | --- |
-| Localization Module Product White Paper | V0.1 | 2026-10-09 | [English PDF](Document/V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf) |
+| Localization Module Product White Paper (Chinese) | V1.1 | 2026-10-08 | [Chinese PDF](downloads/knowledge-community/v2pro-whitepaper-v1.1/%E8%BF%88%E5%B0%94%E5%BE%AE%E8%A7%86_V2Pro%E5%AE%9A%E4%BD%8D%E6%A8%A1%E7%BB%84_%E7%99%BD%E7%9A%AE%E4%B9%A6_v1_1.pdf) |
+| Localization Module Product White Paper (English) | V0.1 | 2026-10-09 | [English PDF](Document/V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf) |
 | First-Time Setup & Mapping Guide | Unversioned | Not specified | [Guide](Document/First-Time%20Setup%20%26%20Mapping%20Guide.md) |
 | Firmware Upgrade & Device IP Modification | Unversioned | June 2026 | [Guide](Document/Firmware%20Upgrade%20%26%20Device%20IP%20Modification.md) |
 
@@ -53,8 +54,10 @@ The module provides localization. Vehicle motion control, goods identification a
 <strong>Device update packages</strong><br>
 <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/rob0525.zip">Web Frontend</a> + <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.2.0/hontai_2.1.43-V2-Normal_971b8_260529A0529_200954_md5182a8.zip">Algorithm (Body)</a><br>
 Update as a matching pair.<br><br>
-<strong>Latest white paper</strong><br>
-<code>V0.1</code> · 2026-10-09<br>
+<strong>White papers by language</strong><br>
+<code>V1.1</code> · Chinese · 2026-10-08<br>
+<a href="downloads/knowledge-community/v2pro-whitepaper-v1.1/%E8%BF%88%E5%B0%94%E5%BE%AE%E8%A7%86_V2Pro%E5%AE%9A%E4%BD%8D%E6%A8%A1%E7%BB%84_%E7%99%BD%E7%9A%AE%E4%B9%A6_v1_1.pdf">Chinese White Paper</a><br><br>
+<code>V0.1</code> · English · 2026-10-09<br>
 <a href="Document/V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf">English White Paper</a><br><br>
 <a href="#user-content-software-update-history"><strong>View software history ↑</strong></a><br>
 <a href="#user-content-document-update-history">View document history ↑</a>

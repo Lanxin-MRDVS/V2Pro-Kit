@@ -8,7 +8,8 @@ Documents open in GitHub preview. Use the file download control if you need a lo
 
 | Document | Use | Version / scope |
 | --- | --- | --- |
-| [Product White Paper](V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf) | Product overview, performance definitions, mounting and environmental limits, software workflow and integration | English V0.1 · 2026-10-09 |
+| [Product White Paper (Chinese)](../downloads/knowledge-community/v2pro-whitepaper-v1.1/%E8%BF%88%E5%B0%94%E5%BE%AE%E8%A7%86_V2Pro%E5%AE%9A%E4%BD%8D%E6%A8%A1%E7%BB%84_%E7%99%BD%E7%9A%AE%E4%B9%A6_v1_1.pdf) | Product overview, performance, system limits, installation, software and integration | Chinese V1.1 · 2026-10-08 |
+| [Product White Paper (English)](V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf) | Product overview, performance definitions, mounting and environmental limits, software workflow and integration | English V0.1 · 2026-10-09 |
 | [First-Time Setup & Mapping Guide](First-Time%20Setup%20%26%20Mapping%20Guide.md) | Existing step-by-step setup, mapping and localization instructions | Unversioned; check installed software |
 | [Firmware Upgrade & Device IP Modification](Firmware%20Upgrade%20%26%20Device%20IP%20Modification.md) | Embedded firmware, frontend and algorithm upgrade procedures | Existing guide · June 2026 |
 
