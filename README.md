@@ -24,13 +24,14 @@ The release version does not replace the individual component versions. Existing
 </details>
 
 <details>
-<summary><strong>Document history</strong> · White Paper V1.1 / V0.1 / deployment guides</summary>
+<summary><strong>Document history</strong> · White Paper V2.1 / V1.1 / V0.1 / deployment guides</summary>
 
 <a id="document-update-history"></a>
 
 | Document | Version | Document date | Read |
 | --- | --- | --- | --- |
-| Localization and Navigation Module Product White Paper | V1.1 | 2026-10-22 | [English PDF](downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf) |
+| Infrastructure-Free RTLS for AGVs, AMRs & Beyond | V2.1 | 2026-12-08 | [English PDF](downloads/knowledge-community/v2pro-whitepaper-v2.1/White%20Paper_Infrastructure-Free%20RTLS%20for%20AGVs%2C%20AMRs%20%26%20Beyond%20by%20MRDVS_v2.1_20261208%281%29.pdf) |
+| Localization and Navigation Module Product White Paper (archived) | V1.1 | 2026-10-22 | [English PDF](downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf) |
 | Localization Module Product White Paper (archived) | V0.1 | 2026-10-09 | [English PDF](Document/V2Pro_Localization_Module_Product_White_Paper_V0.1.pdf) |
 | First-Time Setup & Mapping Guide | Unversioned | Not specified | [Guide](Document/First-Time%20Setup%20%26%20Mapping%20Guide.md) |
 | Firmware Upgrade & Device IP Modification | Unversioned | June 2026 | [Guide](Document/Firmware%20Upgrade%20%26%20Device%20IP%20Modification.md) |
@@ -57,8 +58,8 @@ The module provides localization. Vehicle motion control, goods identification a
 <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/rob_0723.zip">Web Frontend</a> + <a href="https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/download/V2-Pro-V1.3.0/hontai_1.3.0_99aaa_261014A1014_144242_md56e735.zip">Algorithm (Body)</a><br>
 Update as a matching pair.<br><br>
 <strong>Latest white paper</strong><br>
-<code>V1.1</code> · 2026-10-22<br>
-<a href="downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf">English White Paper</a><br><br>
+<code>V2.1</code> · 2026-12-08<br>
+<a href="downloads/knowledge-community/v2pro-whitepaper-v2.1/White%20Paper_Infrastructure-Free%20RTLS%20for%20AGVs%2C%20AMRs%20%26%20Beyond%20by%20MRDVS_v2.1_20261208%281%29.pdf">English White Paper</a><br><br>
 <a href="#user-content-software-update-history"><strong>View software history ↑</strong></a><br>
 <a href="#user-content-document-update-history">View document history ↑</a>
 </td>
@@ -77,7 +78,7 @@ Update as a matching pair.<br><br>
 <tr>
 <td><a id="1-check-product-fit"></a><strong>1. Check product fit</strong></td>
 <td>Confirm the indoor route, mounting space, sensor views, power and positioning requirements.</td>
-<td><a href="downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf">White Paper</a></td>
+<td><a href="downloads/knowledge-community/v2pro-whitepaper-v2.1/White%20Paper_Infrastructure-Free%20RTLS%20for%20AGVs%2C%20AMRs%20%26%20Beyond%20by%20MRDVS_v2.1_20261208%281%29.pdf">White Paper</a></td>
 </tr>
 <tr>
 <td><a id="2-mount-power-and-connect"></a><strong>2. Mount &amp; connect</strong></td>
@@ -170,31 +171,35 @@ V2 Pro supplies localization for AGVs, AMRs and material-handling vehicles in wa
 <a id="3-technical-specifications"></a>
 ### Key specifications and operating limits
 
-The following values come from **White Paper V1.1 (2026-10-22)**, and apply when its installation, environmental and map requirements are met. Validate the delivered firmware and actual operating routes for the project.
+The following values come from **White Paper V2.1 (2026-12-08)**, and apply when its installation, environmental and map requirements are met. Validate the delivered firmware and actual operating routes for the project.
 
 | Parameter | Specification / condition |
 | --- | --- |
-| Localization output | Planar X, Y position, heading and localization status |
-| Localization accuracy | 1–3 cm position error; ±1° heading error |
-| Valid pose output | 20 Hz; output latency <20 ms. Update interval and latency are different measures. |
+| Localization output | Planar X, Y position, heading, pose timestamp and localization status |
+| Localization accuracy | 1–3 cm position error; ±1° heading error under specified operating conditions |
+| Output rate and latency | 20 Hz; onboard localization latency <50 ms; network communication <20 ms typical under ideal wired-Ethernet conditions. These are separate measures. |
 | Vehicle speed | Up to 15 km/h for localization; up to 3 km/h for mapping |
-| Map creation | Up to 20,000 m² and 2,000 m cumulative travel per new mapping session; up to 5,000 m² per extension |
-| Web map display | Up to 250,000 m² including extensions in the supplied web interface; this is not a limit on a user-developed map display frontend |
-| Startup and relocalization | 40 s from power-on to localization; 4 s relocalization; 99% relocalization success rate |
-| Localization availability | >99.9%; availability and relocalization success rate are distinct measures |
-| Motion and QR limits | Approx. 30°/s maximum yaw rate; travel below 8 km/h through the QR detection area; QR detection range 10 m |
-| Operating environment | Primarily indoor; brief outdoor sections require route-specific assessment |
-| Camera | Upward-looking; 1–15 m to overhead features; 108° × 57° field of view (±3°) |
-| LiDAR | 270° scan; 15 m range at 10% reflectivity / 40 m at 90% reflectivity |
-| Connectivity | 100 Mbit/s Ethernet; 2.4 GHz Wi-Fi; CANopen; 2 digital inputs and 2 digital outputs |
-| Power and enclosure | 24 V DC / 3 A supply; 19.2–28.8 V input; IP54; −20 to 60 °C operation |
-| Size and weight | 146.5 × 66.3 × 89.4 mm; approximately 543 g |
+| Mapping session | 20,000 m² area and 2,000 m travel per session; overlapping incremental runs extend coverage |
+| Map capacity | Single-map capacity >100,000 m²; total stored-map area >1,000,000 m², limited by storage space. Capacity is distinct from a single mapping session. |
+| Incremental mapping | Complete relocalization on the existing map before issuing the command; the web interface supports cancelling new-map and incremental-mapping tasks |
+| Startup | Approximately 40 s from power-on to first localization; actual time depends on operating conditions |
+| Relocalization | QR-assisted recovery approximately 0.2 s after detection under suitable conditions; manual map-based recovery time depends on operator proficiency |
+| Operating environment | Primarily indoor; open, feature-sparse outdoor areas require site assessment and may need external GPS/RTK or a project-specific sensor configuration |
+| Camera | Ceiling-forward IR camera; 1–15 m effective range; 108° ±3° horizontal × 57° ±3° vertical; 20 fps; 8 IR emitters. Ceiling heights above 15 m require project assessment. |
+| LiDAR | 270° scan; 15 m range at 10% reflectivity / 40 m at 90%; 15–25 Hz switchable; 0.1° angular resolution; ±30 mm typical ranging accuracy |
+| Connectivity | Ethernet (RJ45), 2.4 GHz Wi-Fi, CAN (CANopen), 2 digital inputs and 2 digital outputs, audio interface |
+| Integration | ROS/ROS 2, UDP, MQTT and HTTP (POST/GET); I/O and CAN are reserved for user integration by default |
+| Power | External 24 V DC / 3 A supply; 19.2–28.8 V input; input current >2.5 A. The internal rechargeable cell backs up the RTC only. |
+| Enclosure and environment | IP54; −20 to 60 °C operation; −40 to 80 °C storage; ≤95% RH, non-condensing |
+| Dimensions | 146.5 × 66.3 × 89.4 mm, excluding permanently attached cables |
 
-Keep the camera and LiDAR views clear and mount the module level on a rigid structure. Avoid long, feature-poor routes and prolonged direct sunlight on the camera. Reusing a map after a small mounting-height change requires a difference of no more than 50 cm and unchanged surrounding LiDAR features. Use a separate map for each floor.
+Native geofencing with automatic digital-output triggering and factory reset are not currently available. Custom zone-based logic can use position data and digital I/O; planned capabilities are not standard delivered functions.
 
-Start and finish each map extension in the existing mapped area and re-enter it as often as practical. Export a map backup before mapping. After manually applying a new map, restart the program, wait about 30 seconds and relocalize. A recognized mapped QR tag automatically selects its associated map and restores localization without a manual restart. QR tags must be registered, fully visible and printed at original size with a toner-based laser printer; no two tags may appear in the camera view at the same time.
+Keep the camera and LiDAR views clear and mount the module level on a rigid structure. Avoid long, feature-poor routes and prolonged direct sunlight on the camera. Re-mapping is recommended when changing vehicle models. Before reusing a map, confirm mounting height (Z), orientation and surrounding LiDAR-visible features with MRDVS. Use a separate map for each floor.
 
-Coordinates alone do not establish valid localization: check localization status and timestamps. The module continues computing onboard, so communication loss and localization failure are different conditions. Full performance definitions and limits are in the [White Paper](downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf).
+Complete relocalization on the existing map before starting an incremental-mapping task; use overlapping runs that reconnect with the existing map. Export a map backup before mapping. After manually applying a new map, restart the program, wait about 30 seconds and relocalize. A recognized mapped QR tag automatically selects its associated map and restores localization without a manual restart. QR tags must be registered, fully visible and printed at original size with a toner-based laser printer; no two tags may appear in the camera view at the same time.
+
+Coordinates alone do not establish valid localization: check localization status and timestamps. The module continues computing onboard, so communication loss and localization failure are different conditions. Full performance definitions and limits are in the [White Paper](downloads/knowledge-community/v2pro-whitepaper-v2.1/White%20Paper_Infrastructure-Free%20RTLS%20for%20AGVs%2C%20AMRs%20%26%20Beyond%20by%20MRDVS_v2.1_20261208%281%29.pdf).
 
 </details>
 

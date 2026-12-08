@@ -1,7 +1,7 @@
 # V2 Pro First-Time Setup & Mapping Guide
 
 
-> Reviewed against [White Paper V1.1 (2026-10-22)](https://github.com/Lanxin-MRDVS/V2Pro-Kit/blob/main/downloads/knowledge-community/v2pro-whitepaper-v1.1/MRDVS_V2Pro_White_Paper_v1_1.pdf) and [V1.3.0 packages](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.3.0) on 2026-12-08. Existing screenshots illustrate an earlier frontend.
+> Reviewed against [White Paper V2.1 (2026-12-08)](https://github.com/Lanxin-MRDVS/V2Pro-Kit/blob/main/downloads/knowledge-community/v2pro-whitepaper-v2.1/White%20Paper_Infrastructure-Free%20RTLS%20for%20AGVs%2C%20AMRs%20%26%20Beyond%20by%20MRDVS_v2.1_20261208%281%29.pdf) and [V1.3.0 packages](https://github.com/Lanxin-MRDVS/V2Pro-Kit/releases/tag/V2-Pro-V1.3.0) on 2026-12-08. Existing screenshots illustrate an earlier frontend.
 
 ## Document Overview
 
@@ -100,7 +100,7 @@ To access the Web Portal, open your web browser and enter http://192.168.100.201
 
 ## 3. Creating a Map
 
-A new session covers up to 20,000 m² and 2,000 m of travel; each extension adds up to 5,000 m². Start and finish extensions inside the existing map and re-enter it when practical. The supplied web frontend displays up to 250,000 m² including extensions; this is not a limit on user-developed map display frontends. Export a map backup before starting. Once capture begins, communication may be disconnected while the module remains powered; reconnect to end capture.
+A new mapping session covers 20,000 m² and 2,000 m of travel. V2.1 specifies single-map capacity above 100,000 m² and total stored-map area above 1,000,000 m², limited by storage space; these capacities are distinct from one mapping session. Before issuing an incremental-mapping command, complete relocalization on the existing map. Extend coverage with overlapping runs that reconnect with it. The web interface supports cancelling new-map and incremental-mapping tasks. Export a map backup before starting. Once capture begins, communication may be disconnected while the module remains powered; reconnect to end capture.
 
 After manually applying a new map, restart the program, wait about 30 seconds, relocalize, and verify position and heading. A mapped QR tag automatically selects its associated map and relocalizes without a manual restart.
 
@@ -334,7 +334,7 @@ Therefore, it is strongly recommended to provide a continuous power supply from
 If continuous power is truly not feasible, the following re-localization solutions are available:
 
 Option 1: Visual QR-Code Re-localization
-This is the fastest and most reliable method for recovering position after power loss. AprilTag QR codes can be deployed on ceilings, walls, or columns. If the vehicle is moved while off (e.g., towed to a new bay), simply drive it to any pre-deployed QR code in the facility. The onboard camera will scan the code, and the system will re-establish its exact position in approximately 4 seconds under the white paper conditions.
+This is the fastest and most reliable method for recovering position after power loss. AprilTag QR codes can be deployed on ceilings, walls, or columns. If the vehicle is moved while off (e.g., towed to a new bay), simply drive it to any pre-deployed QR code in the facility. The onboard camera will scan the code, and the system will re-establish its exact position in approximately 0.2 seconds after QR-code detection under suitable detection conditions. This is separate from the approximately 40-second power-on-to-first-localization time.
 Additionally, QR codes can be placed at the vehicle charging station or parking area. In this case, the system will automatically re-localize each time the device is powered on.
 
 Option 2: Manual Map-Based Re-localization
@@ -355,7 +355,7 @@ For Vibration & Occlusion: Industrial-grade mechanical design withstands typical
 
 ### Q: Do I need to re-map if the vehicle model (especially with different height) is changed?
 
-**A:** A map cannot be assumed reusable after a mounting-height change. A small difference of no more than 50 cm relative to the mapping height is allowed only when the surrounding LiDAR features remain unchanged. Update the mounting parameters and validate the intended routes. Otherwise create a suitable map for the new mounting arrangement.
+**A:** Re-mapping is recommended when changing vehicle models: roof height, mounting geometry and structural occlusion can change the camera view and LiDAR-visible features. Before reusing a map, confirm mounting height (Z), orientation and surrounding LiDAR-visible features with MRDVS. Separate mapping may be required when mounting or environmental differences are significant.
 
 ### Q: Is separate mapping required for different floors? 
 
